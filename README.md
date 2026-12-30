@@ -23,3 +23,18 @@ A 10-slide strategic intelligence report on the marketing, sales and pricing con
 | 6-7 | Trends | AI in pricing; monetizing AI |
 | 8 | AI pricing software | PROS, Zilliant, Vendavo, Pricefx and market-size caveats |
 | 9-10 | Opportunities and initiatives | Four gaps and four recommended growth plays |
+
+## What this project demonstrates
+
+Market research from public sources, competitor analysis, synthesis of industry trends into a point of view, and consulting-style communication (answer first, one idea per slide, sourced claims).
+
+## Method and sources
+
+- Sources by slide: [`docs/sources.md`](docs/sources.md)
+- Research approach and caveats: [`docs/methodology.md`](docs/methodology.md)
+
+This is independent desk research from public sources, not client work. The recommendations are analyst judgment, not company plans.
+
+## Related project
+
+[pmo-reporting-automation](https://github.com/<your-username>/pmo-reporting-automation): a Python workflow that automates weekly PMO status reports and a governance dashboard.
