@@ -4,7 +4,7 @@ A 10-slide strategic intelligence report on the marketing, sales and pricing con
 
 ![Cover slide](assets/slide-previews/01-cover.png)
 
-**Read the deck:** [`deck/strategic-intelligence-report.pdf`](deck/strategic-intelligence-report.pdf)
+**Read the deck:** [`deck/strategic-intelligence-report.pdf`](https://github.com/shwetayd3/Strategic-Intelligence-Pricing-Consulting/blob/main/deck/Strategic%20Intelligence%20Marketing%2C%20Sales%20%26%20Pricing%20Consulting.pdf)
 
 ## Key findings
 
