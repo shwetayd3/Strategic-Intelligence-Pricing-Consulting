@@ -37,4 +37,4 @@ This is independent desk research from public sources, not client work. The reco
 
 ## Related project
 
-[pmo-reporting-automation](https://github.com/<your-username>/pmo-reporting-automation): a Python workflow that automates weekly PMO status reports and a governance dashboard.
+[pmo-reporting-automation](https://github.com/shwetayd3/AI-Powered-PMO-Reporting-Automation): a Python workflow that automates weekly PMO status reports and a governance dashboard.
