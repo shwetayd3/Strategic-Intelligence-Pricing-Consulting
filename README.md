@@ -2,7 +2,7 @@
 
 A 10-slide strategic intelligence report on the marketing, sales and pricing consulting market: who competes, how AI is changing pricing, and where a commercial practice can grow.
 
-![Cover slide](assets/slide-previews/01-cover.png)
+![Cover slide](assets/slide-previews/asset-1.png)
 
 **Read the deck:** [`deck/strategic-intelligence-report.pdf`](https://github.com/shwetayd3/Strategic-Intelligence-Pricing-Consulting/blob/main/deck/Strategic%20Intelligence%20Marketing%2C%20Sales%20%26%20Pricing%20Consulting.pdf)
 
